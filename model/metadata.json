@@ -1,0 +1,27 @@
+{
+  "classes": [
+    "Matang",
+    "Mentah"
+  ],
+  "input_size": [
+    128,
+    128,
+    3
+  ],
+  "input_range": [
+    0,
+    255
+  ],
+  "resize": "PIL bilinear",
+  "dataset": "Project-AgML/tomato_adaptive_yolov8_detection",
+  "revision": "569155d156c444bcbeb39d716e48027c9d46e771",
+  "source_label_mapping": {
+    "0": "Matang",
+    "2": "Mentah"
+  },
+  "seed": 42,
+  "batch_size": 32,
+  "max_epochs": 20,
+  "tensorflow": "2.20.0",
+  "keras": "3.16.0"
+}

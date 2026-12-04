@@ -1,0 +1,8 @@
+{
+  "test_loss": 0.09450885653495789,
+  "test_accuracy": 0.984375,
+  "roc_auc_matang": 0.9951171875,
+  "epoch_checkpoint": 11,
+  "jumlah_parameter": 56354,
+  "jumlah_test": 128
+}

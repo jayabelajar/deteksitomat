@@ -1,0 +1,5 @@
+tensorflow==2.20.0
+keras==3.16.0
+streamlit>=1.40,<2
+numpy<3
+Pillow>=10
